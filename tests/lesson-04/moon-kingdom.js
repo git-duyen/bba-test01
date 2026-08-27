@@ -10,8 +10,8 @@ function createCharacters() {
     const charactersPowerUp = characters.map((newArray) =>
     ({
         name: newArray.name.toUpperCase(),
-        level: newArray.level,
-        health: newArray.health * 2
+        level: newArray.level * 2,
+        health: newArray.health * 3
     }));
     const possibleWinners = characters.filter(strongHealth => strongHealth.health > 1000);
    return { charactersPowerUp, possibleWinners };
